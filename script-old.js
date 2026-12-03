@@ -935,6 +935,7 @@ if (caseEl && tiles.length) {
     opener = from || document.activeElement;
     fill(i);
     caseEl.hidden = false;
+    paper.scrollTop = 0;     // again now it's visible: fill() ran while hidden, where scrolling is ignored
     placePhones();
     document.body.classList.add('case-lock');
     requestAnimationFrame(() => requestAnimationFrame(() => caseEl.classList.add('is-open')));
