@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles-old.css?v=188" />
+<link rel="stylesheet" href="styles-old.css?v=190" />
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -24,7 +24,15 @@
 
   <div class="hero" id="about">
   <header class="site-head">
-    <nav class="tabs" aria-label="Main">
+    <!-- phones only (styles-old.css): the menu below folds away behind this -->
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg class="menu-icon" viewBox="0 0 28 22" aria-hidden="true">
+        <path class="m1" d="M2 4.6C9 3.5 18 3.7 26 4.1"/>
+        <path class="m2" d="M2 11.2C10 10.6 17 11.6 26 10.8"/>
+        <path class="m3" d="M2 17.6C8 18.3 19 17.4 26 17.9"/>
+      </svg>
+    </button>
+    <nav class="tabs" id="site-nav" aria-label="Main">
       <a class="tab" href="#about" data-note="me">
         <span class="tab-art art-girl" aria-hidden="true">
           <svg viewBox="0 0 72 86" fill="none" stroke="currentColor" stroke-width="1.8"
@@ -931,13 +939,13 @@
         </section>
 
         <nav class="case-nav" aria-label="More projects">
-          <button class="case-prev" type="button"><span aria-hidden="true">&larr;</span> <span class="case-prev-name"></span></button>
-          <button class="case-next" type="button"><span class="case-next-name"></span> <span aria-hidden="true">&rarr;</span></button>
+          <button class="case-prev" type="button"><span class="case-nav-label"><span aria-hidden="true">&larr;</span> previous</span><span class="case-prev-name"></span></button>
+          <button class="case-next" type="button"><span class="case-nav-label">next <span aria-hidden="true">&rarr;</span></span><span class="case-next-name"></span></button>
         </nav>
       </div>
     </article>
   </div>
 
-  <script src="script-old.js?v=114"></script>
+  <script src="script-old.js?v=115"></script>
 </body>
 </html>

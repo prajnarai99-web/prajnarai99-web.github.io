@@ -1357,3 +1357,23 @@ if (statsWave) {
   addEventListener('scroll', queue, { passive: true });
   document.documentElement.addEventListener('pointerleave', () => { x = y = -1e4; doze(); });
 })();
+
+/* ---------- phones: the hamburger opens the menu card; tapping a link, tapping anywhere else or
+   pressing Escape closes it ---------- */
+(() => {
+  const head = document.querySelector('.site-head');
+  const btn = head && head.querySelector('.menu-toggle');
+  if (!btn) return;
+  const set = (open) => {
+    head.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  btn.addEventListener('click', () => set(!head.classList.contains('is-open')));
+  head.querySelectorAll('.tab').forEach((a) => a.addEventListener('click', () => set(false)));
+  document.addEventListener('click', (e) => { if (!head.contains(e.target)) set(false); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && head.classList.contains('is-open')) { set(false); btn.focus(); }
+  });
+  matchMedia('(min-width: 601px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+})();
