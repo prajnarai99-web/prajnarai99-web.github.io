@@ -3012,7 +3012,10 @@ body.case-lock{overflow:hidden;}
   .tab:hover,.tab:focus-visible{transform:none;color:var(--red);}
   .tab-art,.tab .sparks,.tab-ring{display:none;}
   /* each tab's little red note sits at the end of its row */
-  .tab::after{position:static;margin-left:auto;transform:none;opacity:1;font-size:14px;transition:none;}
+  .tab::after{position:static;margin-left:auto;transform:none;opacity:1;font-size:14px;transition:none;
+    white-space:normal;text-align:right;line-height:1.2;min-width:0;flex:0 1 auto;}   /* on a narrow phone a long note wraps instead of pushing out of the card */
+  .tab{min-width:0;}
+  .tab .tab-label{flex:none;}
 
   /* the cats, smaller, so none of them crowds the circled section names */
   .nap-cat{--s:.5;right:24px;}
