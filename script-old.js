@@ -218,9 +218,7 @@ const PROJECTS = {
   'merusri': {
     brand: '#3E6470',
     year: '',
-    url: 'preview.odigma.ooo/merusri-website',
-    live: 'https://preview.odigma.ooo/merusri-website/Home.html',
-    liveLabel: 'view staging site',               // not public yet, so the button says so
+    url: 'merusri developers · in staging',   // staging links taken off: not public, so no button
     role: 'ui/ux design',
     tools: 'figma, claude',
     page: 'assets/work/merusri-page.jpg',
@@ -293,9 +291,7 @@ const PROJECTS = {
   'purva': {
     brand: '#1E3A6E',
     year: '',
-    url: 'stage.odigma.com/purva-orient-grand',
-    live: 'https://stage.odigma.com/purva-orient-grand/',
-    liveLabel: 'view staging site',               // not public yet, so the button says so
+    url: 'purva orient grand · in staging',   // staging links taken off: not public, so no button
     role: 'ui/ux design, motion',
     tools: 'figma, claude',
     video: 'assets/work/purva-banner-rec.mp4',   // recorded frame by frame from the landing page itself, 60fps
@@ -328,9 +324,7 @@ const PROJECTS = {
   'codename': {
     brand: '#8E6B52',
     year: '',
-    url: 'stage.odigma.com/codename-park',
-    live: 'https://stage.odigma.com/codename-park/',
-    liveLabel: 'view staging site',               // not public yet, so the button says so
+    url: 'codename park · in staging',   // staging links taken off: not public, so no button
     role: 'ui/ux design, motion',
     tools: 'figma, claude',
     video: 'assets/work/codename-tour.mp4',
@@ -366,9 +360,7 @@ const PROJECTS = {
   'diamond': {
     brand: '#3D84C4',
     year: '',
-    url: 'stage.odigma.ooo/purvankara/codename-diamond-lp',
-    live: 'https://stage.odigma.ooo/purvankara/codename-diamond-lp/',
-    liveLabel: 'view staging site',               // not public yet, so the button says so
+    url: 'codename diamond · in staging',   // staging links taken off: not public, so no button
     role: 'ui/ux design, motion',
     tools: 'figma, claude',
     video: 'assets/work/diamond-rec.mp4',   // recorded frame by frame from the staging page itself, 60fps
@@ -458,9 +450,7 @@ const PROJECTS = {
   'serenova': {
     brand: '#4B5441',
     year: '',
-    url: 'preview.odigma.ooo/merusri-serenova-lp',
-    live: 'https://preview.odigma.ooo/merusri-serenova-lp/',
-    liveLabel: 'view staging site',               // not public yet, so the button says so
+    url: 'merusri serenova · in staging',   // staging links taken off: not public, so no button
     role: 'ui/ux design',
     tools: 'figma, claude',
     page: 'assets/work/serenova-page.jpg',
