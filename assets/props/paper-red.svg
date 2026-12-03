@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="38.5 301.3 208.6 209.8"><g>
+		
+			<linearGradient id="SVGID_00000148654572103962640910000011645654199117063087_" gradientUnits="userSpaceOnUse" x1="1174.7257" y1="507.7813" x2="1174.7257" y2="308.3658" gradientTransform="matrix(-1 0 0 1 1315.7715 0)">
+			<stop  offset="0" style="stop-color:#F0E7D7"/>
+			<stop  offset="0.25" style="stop-color:#999389"/>
+			<stop  offset="0.8" style="stop-color:#B6AFA3"/>
+			<stop  offset="1" style="stop-color:#B3ACA0"/>
+		</linearGradient>
+		<path style="fill:url(#SVGID_00000148654572103962640910000011645654199117063087_);" d="M51.171,308.713l-2.74,144.037
+			c0,34.612-6.917,55.379-6.917,55.379s103.829-6.924,179.967-6.924h19.095V308.713H51.171z"/>
+		<g>
+			
+				<linearGradient id="SVGID_00000062184992703355209810000011235802123176221836_" gradientUnits="userSpaceOnUse" x1="1175.2913" y1="499.8299" x2="1171.889" y2="480.535" gradientTransform="matrix(-1 0 0 1 1315.7715 0)">
+				<stop  offset="0" style="stop-color:#D6CEC0"/>
+				<stop  offset="0.1529" style="stop-color:#DCD4C5"/>
+				<stop  offset="0.5571" style="stop-color:#E7DECF"/>
+				<stop  offset="1" style="stop-color:#EBE2D2"/>
+			</linearGradient>
+			<path style="fill:url(#SVGID_00000062184992703355209810000011235802123176221836_);" d="M63.959,466.442
+				c0,0,137.957,31.941,165.334,31.941c-41.064,0-174.701-13.698-174.701-13.698C59.154,484.686,63.959,466.442,63.959,466.442z"/>
+			
+				<linearGradient id="SVGID_00000063592379492692329320000000416533505992365237_" gradientUnits="userSpaceOnUse" x1="147.1665" y1="304.6992" x2="147.1665" y2="503.8624">
+				<stop  offset="0" style="stop-color:#F0E7D7"/>
+				<stop  offset="0.1593" style="stop-color:#F2E9D9"/>
+				<stop  offset="0.4725" style="stop-color:#F7EEDD"/>
+				<stop  offset="1" style="stop-color:#F0E7D7"/>
+			</linearGradient>
+			<path style="fill:url(#SVGID_00000063592379492692329320000000416533505992365237_);" d="M50.258,461.882
+				c0,9.127,0,22.815,4.564,22.815c4.561,0,9.125-18.255,9.125-18.255s137.97,31.941,165.347,31.941h14.782V304.3H50.258V461.882z"
+				/>
+		</g>
+	</g></svg>
