@@ -3030,4 +3030,11 @@ body.case-lock{overflow:hidden;}
   .foot-cat .cat-sit .cat-head{transform:translateY(-1px) rotate(-7deg);}
   .foot-cat .cat-sit .cat-eyes{transform:translateY(-1.2px);}
 }
-}
+
+/* ---------- only what's on screen moves (script-old.js): loops in a part of the page that's scrolled
+   out of view, or behind an open case study, are paused. they carry on from the same spot when you
+   come back, so nothing looks different ---------- */
+.is-away *,
+body.case-lock :is(.hero, .work, .exp, .skills, .connect) *{animation-play-state:paused !important;}
+/* the floating tool boxes get their own layer, so their bob runs off the main thread */
+.tool-box{will-change:translate;}

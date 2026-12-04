@@ -31,14 +31,33 @@ if (work && cards.length) {
   const phone = matchMedia('(max-width:600px)');
   const stackedView = matchMedia('(max-width:820px)');      // the about page stacks: text, then photo
 
+  // where the section sits on the page is measured once (and again only when something changes size),
+  // and the scroll position comes from the scroll event: reading the layout inside every frame would
+  // make the browser lay the whole page out early, every frame
+  const hero = document.querySelector('.hero');
+  let y = scrollY;
+  let top = 0;
+  let travel = 1;
+  let lastEnd = null;            // the stack is still at one end (before / after): nothing to redraw
+  let force = true;
+  const measure = () => {
+    top = work.getBoundingClientRect().top + scrollY;
+    travel = Math.max(1, work.offsetHeight - innerHeight);
+    force = true;
+  };
+  measure();
+
   const draw = () => {
     queued = false;
     const step = phone.matches ? 5 : 16;
     const tilt = phone.matches ? 0.8 : 1.6;
     const vh = window.innerHeight;
-    const travel = work.offsetHeight - vh;
-    const raw = -work.getBoundingClientRect().top / travel;   // negative while the book is still on screen
+    const raw = (y - top) / travel;                    // negative while the book is still on screen
     const p = clamp(raw);
+    const end = raw <= -0.12 ? 'before' : raw >= 1 ? 'after' : null;
+    if (end && end === lastEnd && !force) return;      // already drawn at this end
+    lastEnd = end;
+    force = false;
 
     // it fades in small, pinned on the book, then travels down and grows
     const appear = smooth(clamp((raw + 0.105) / 0.065));
@@ -116,9 +135,12 @@ if (work && cards.length) {
     });
   };
 
-  const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+  const onScroll = () => { y = scrollY; if (!queued) { queued = true; requestAnimationFrame(draw); } };
   addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', onScroll);
+  const remeasure = () => { measure(); onScroll(); };
+  addEventListener('resize', remeasure);
+  new ResizeObserver(remeasure).observe(work);
+  if (hero) new ResizeObserver(remeasure).observe(hero);   // the about page above it can change height (fonts, photo)
 
   // On phones each card holds its own list, so the cards differ in height. They all line up
   // on the tallest one (see --card-h in styles.css), so the papers stack in one place.
@@ -1066,28 +1088,32 @@ if (statsWave) {
     if (still) return;
 
     let offset = 0;
-    let lastY = scrollY;
+    let y = scrollY;         // kept up to date by the scroll event: reading scrollY inside the frame
+    let lastY = y;           // would make the browser lay the whole page out early, every frame
     let push = 0;            // extra speed from scrolling
     let slow = 1;            // eases down while hovered
     let visible = false;
-
-    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(statsWave);
-    statsWave.addEventListener('pointerenter', () => { slow = 0.25; });
-    statsWave.addEventListener('pointerleave', () => { slow = 1; });
+    let running = false;     // the loop only runs while the ribbon is on screen
 
     const tick = () => {
-      const dy = scrollY - lastY;
-      lastY = scrollY;
+      if (!visible) { running = false; return; }
+      if (document.body.classList.contains('case-lock')) { requestAnimationFrame(tick); return; }   // hidden behind a case study
+      const dy = y - lastY;
+      lastY = y;
       push += (Math.max(-40, Math.min(40, dy)) * 0.35 - push) * 0.12;
-      if (visible) {
-        offset -= 0.55 * slow + push;
-        if (offset <= -runLen) offset += runLen;
-        if (offset > 0) offset -= runLen;
-        tp.setAttribute('startOffset', offset.toFixed(1));
-      }
+      offset -= 0.55 * slow + push;
+      if (offset <= -runLen) offset += runLen;
+      if (offset > 0) offset -= runLen;
+      tp.setAttribute('startOffset', offset.toFixed(1));
       requestAnimationFrame(tick);
     };
-    requestAnimationFrame(tick);
+    addEventListener('scroll', () => { y = scrollY; }, { passive: true });
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible && !running) { running = true; lastY = y = scrollY; push = 0; requestAnimationFrame(tick); }
+    }).observe(statsWave);
+    statsWave.addEventListener('pointerenter', () => { slow = 0.25; });
+    statsWave.addEventListener('pointerleave', () => { slow = 1; });
   };
 
   (document.fonts?.ready || Promise.resolve()).then(start);
@@ -1376,4 +1402,16 @@ if (statsWave) {
     if (e.key === 'Escape' && head.classList.contains('is-open')) { set(false); btn.focus(); }
   });
   matchMedia('(min-width: 601px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+})();
+
+/* ---------- only what's on screen moves. The cats, the fish bowl, the sparkles and the floating tools
+   loop forever, and most are SVG drawings the browser redraws on the main thread every frame. A part of
+   the page scrolled well out of view is marked .is-away, and its loops pause (styles-old.css), as does
+   everything behind an open case study, so a phone only works on what you can see ---------- */
+(() => {
+  const parts = document.querySelectorAll('.hero, .work, .exp, .skills, .connect');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => e.target.classList.toggle('is-away', !e.isIntersecting));
+  }, { rootMargin: '150px 0px' });
+  parts.forEach((p) => io.observe(p));
 })();
