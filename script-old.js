@@ -175,39 +175,39 @@ const PROJECTS = {
     year: '',            // the tile already says "website · live"
     url: 'fusionaix.com',
     live: 'https://www.fusionaix.com/',
-    role: 'ui/ux design',
-    tools: 'figma, claude',
+    role: 'UI/UX design',
+    tools: 'Figma, Claude',
     page: 'assets/work/fusionaix-hifi.jpg',          // the main player shows the hi-fi design
     mobileRec: true,     // on a phone, the player shows the mobile page in a phone instead (readable there)
-    recLabel: 'hi-fi prototype',
+    recLabel: 'Hi-fi prototype',
     recSeconds: 22,
-    note: 'one design language across 15+ pages, so a dense enterprise story always reads the same way.',
+    note: 'One design language across 15+ pages, so a dense enterprise story always reads the same way.',
     // design to live, for the About Us page: [label, tall image, caption]
     process: [
-      ['hi-fi prototype', 'assets/work/fusionaix-hifi.jpg', 'the About Us page in Figma: brand blue, photography, the dashed story timeline'],
-      ['live site', 'assets/work/fusionaix-home.jpg', 'the same design language, live on fusionaix.com'],
+      ['Hi-fi prototype', 'assets/work/fusionaix-hifi.jpg', 'The About Us page in Figma: brand blue, photography, the dashed story timeline'],
+      ['Live site', 'assets/work/fusionaix-home.jpg', 'The same design language, live on fusionaix.com'],
     ],
     shots: [
-      ['home', 0, 'assets/work/fusionaix-home.jpg'],
-      ['ai agents', 16, 'assets/work/fusionaix-home.jpg'],
-      ['ai products', 31, 'assets/work/fusionaix-home.jpg'],
-      ['industries', 75, 'assets/work/fusionaix-home.jpg'],
-      ['success stories', 0, 'assets/work/fusionaix-page.jpg'],
-      ['a story card', 23, 'assets/work/fusionaix-page.jpg'],
+      ['Home', 0, 'assets/work/fusionaix-home.jpg'],
+      ['AI agents', 16, 'assets/work/fusionaix-home.jpg'],
+      ['AI products', 31, 'assets/work/fusionaix-home.jpg'],
+      ['Industries', 75, 'assets/work/fusionaix-home.jpg'],
+      ['Success stories', 0, 'assets/work/fusionaix-page.jpg'],
+      ['A story card', 23, 'assets/work/fusionaix-page.jpg'],
     ],
     // the written case study: [heading, paragraph or list of points]
-    phone: { page: 'assets/work/fusionaix-m-page.jpg', h: 8932, at: [['hero', 0], ['ai agents', 2355], ['ai products', 5034]] },
+    phone: { page: 'assets/work/fusionaix-m-page.jpg', h: 8932, at: [['Hero', 0], ['AI agents', 2355], ['AI products', 5034]] },
     story: [
-      ['overview', 'fusionAIx is an AI strategy and engineering company that helps enterprises move from AI ambition to production, working across Pega, Microsoft and ServiceNow. I designed their website in Figma, from the home page through every inner page, and it’s now live.'],
-      ['the challenge', 'fusionAIx sells complex, technical work: agentic AI, low-code platforms and legacy migrations. The site had to explain that clearly to business leaders, still give technical buyers the detail they look for, and stay consistent across a lot of pages.'],
-      ['what i did', [
-        '15+ page templates in figma: home, about, services, industries, technologies, solutions, success stories, careers and job pages, blog, webinars, white papers and contact',
-        'a home page that moves from the big promise to proof: services, ai products, accelerators, recognition, industries and client voices',
-        'a repeatable card system for services, products and stories, so new content drops in without a redesign',
-        'a success stories page where every project follows the same four beats: overview, challenges, solution, outcome',
-        'one navbar, footer and call-to-action band shared by every page',
+      ['Overview', 'fusionAIx is an AI strategy and engineering company that helps enterprises move from AI ambition to production, working across Pega, Microsoft and ServiceNow. I designed their website in Figma, from the home page through every inner page, and it’s now live.'],
+      ['The challenge', 'fusionAIx sells complex, technical work: agentic AI, low-code platforms and legacy migrations. The site had to explain that clearly to business leaders, still give technical buyers the detail they look for, and stay consistent across a lot of pages.'],
+      ['What I did', [
+        '15+ page templates in Figma: home, about, services, industries, technologies, solutions, success stories, careers and job pages, blog, webinars, white papers and contact',
+        'A home page that moves from the big promise to proof: services, AI products, accelerators, recognition, industries and client voices',
+        'A repeatable card system for services, products and stories, so new content drops in without a redesign',
+        'A success stories page where every project follows the same four beats: overview, challenges, solution, outcome',
+        'One navbar, footer and call-to-action band shared by every page',
       ]],
-      ['the result', 'The site is live at fusionaix.com, with one design language carried from the home page all the way to careers and insights.'],
+      ['The result', 'The site is live at fusionaix.com, with one design language carried from the home page all the way to careers and insights.'],
     ],
   },
   'dsmax': {
@@ -215,52 +215,52 @@ const PROJECTS = {
     year: '',
     url: 'dsmaxproperties.com',
     live: 'https://www.dsmaxproperties.com/',
-    role: 'ui/ux design',
-    tools: 'figma, claude',
+    role: 'UI/UX design',
+    tools: 'Figma, Claude',
     page: 'assets/work/dsmax-page.jpg?v=2',
     process: [
-      ['final design', 'assets/work/dsmax-page.jpg?v=2', 'the live homepage on dsmaxproperties.com'],
+      ['Final design', 'assets/work/dsmax-page.jpg?v=2', 'The live homepage on dsmaxproperties.com'],
     ],
-    note: 'two filters, location and status, do most of the work for a buyer scanning 12 projects.',
-    shots: [['home', 0], ['our projects', 21], ['why choose us', 58], ['refer & earn', 67], ['endorsements', 76], ['homeowners speak', 93]],
-    phone: { page: 'assets/work/dsmax-m-page.jpg', h: 9861, at: [['hero', 0], ['our projects', 1086], ['refer & earn', 5972]] },
+    note: 'Two filters, location and status, do most of the work for a buyer scanning 12 projects.',
+    shots: [['Home', 0], ['Our projects', 21], ['Why choose us', 58], ['Refer & earn', 67], ['Endorsements', 76], ['Homeowners speak', 93]],
+    phone: { page: 'assets/work/dsmax-m-page.jpg', h: 9861, at: [['Hero', 0], ['Our projects', 1086], ['Refer & earn', 5972]] },
     story: [
-      ['overview', 'DS-MAX Properties is one of Bengaluru’s best-known home builders, with apartments across the city as well as commercial and government projects. The website is where buyers browse projects, compare locations and get in touch.'],
-      ['the challenge', 'A home buyer arrives with two questions: where is it, and how ready is it? With a dozen projects spread across Bengaluru, the site had to make it quick to find the right home by area and construction status, while building trust in a builder they’ll be with for years.'],
-      ['what i did', [
-        'a hero slideshow that puts one flagship project, its RERA number and its location front and centre',
-        'a project grid with location and status filters, so buyers narrow 12 projects down to the few that fit',
-        'one consistent project card: photo, name, area, 2 & 3 BHK and a clear “view details”',
-        'trust built in layers: the founder’s note, why choose us, bank endorsements and homeowner video stories',
-        'separate paths for refer & earn, landowners, investors and channel partners',
+      ['Overview', 'DS-MAX Properties is one of Bengaluru’s best-known home builders, with apartments across the city as well as commercial and government projects. The website is where buyers browse projects, compare locations and get in touch.'],
+      ['The challenge', 'A home buyer arrives with two questions: where is it, and how ready is it? With a dozen projects spread across Bengaluru, the site had to make it quick to find the right home by area and construction status, while building trust in a builder they’ll be with for years.'],
+      ['What I did', [
+        'A hero slideshow that puts one flagship project, its RERA number and its location front and centre',
+        'A project grid with location and status filters, so buyers narrow 12 projects down to the few that fit',
+        'One consistent project card: photo, name, area, 2 & 3 BHK and a clear “view details”',
+        'Trust built in layers: the founder’s note, why choose us, bank endorsements and homeowner video stories',
+        'Separate paths for refer & earn, landowners, investors and channel partners',
       ]],
-      ['the result', 'The site is live at dsmaxproperties.com, with 12 projects to browse, location and status filters, and video endorsements from banks and homeowners.'],
+      ['The result', 'The site is live at dsmaxproperties.com, with 12 projects to browse, location and status filters, and video endorsements from banks and homeowners.'],
     ],
   },
   'merusri': {
     brand: '#3E6470',
     year: '',
-    url: 'merusri developers · in staging',   // staging links taken off: not public, so no button
-    role: 'ui/ux design',
-    tools: 'figma, claude',
+    url: 'Merusri Developers · in staging',   // staging links taken off: not public, so no button
+    role: 'UI/UX design',
+    tools: 'Figma, Claude',
     page: 'assets/work/merusri-page.jpg',
     process: [
-      ['final design', 'assets/work/merusri-page.jpg', 'the redesign in staging: aerial video, serif type, warm neutrals'],
+      ['Final design', 'assets/work/merusri-page.jpg', 'The redesign in staging: aerial video, serif type, warm neutrals'],
     ],
-    note: 'a calmer, more premium look: aerial video, serif type and room to breathe.',
-    shots: [['home', 0], ['about', 14], ['why merusri', 31], ['projects', 44], ['customer stories', 59], ['awards', 70]],
+    note: 'A calmer, more premium look: aerial video, serif type and room to breathe.',
+    shots: [['Home', 0], ['About', 14], ['Why Merusri', 31], ['Projects', 44], ['Customer stories', 59], ['Awards', 70]],
     story: [
-      ['overview', 'Merusri Developers builds villa and plotted communities in Devanahalli and North Bengaluru, close to the international airport. The company was founded in 2014 by a former IBM research scientist, and the brand leans on rigour and openness. This redesign gives them a calmer, more premium home on the web.'],
-      ['the challenge', 'Plot and villa buyers are careful: they want to trust the land, the approvals and the builder before they ever visit. The site had to feel premium and unhurried, while keeping nine projects, reviews and credentials easy to find.'],
-      ['what i did', [
-        'a full-bleed aerial video hero with one line: “space, design and certainty, together”',
-        'a quiet, editorial look: serif headings, warm neutrals and generous white space',
-        'four “why merusri” cards that turn the brand’s values into plain promises',
-        'a full-width project slider to browse nine communities one at a time',
-        'trust in layers: customer stories, awards and the founder’s story',
-        'blogs and an NRI corner for buyers still doing their research',
+      ['Overview', 'Merusri Developers builds villa and plotted communities in Devanahalli and North Bengaluru, close to the international airport. The company was founded in 2014 by a former IBM research scientist, and the brand leans on rigour and openness. This redesign gives them a calmer, more premium home on the web.'],
+      ['The challenge', 'Plot and villa buyers are careful: they want to trust the land, the approvals and the builder before they ever visit. The site had to feel premium and unhurried, while keeping nine projects, reviews and credentials easy to find.'],
+      ['What I did', [
+        'A full-bleed aerial video hero with one line: “space, design and certainty, together”',
+        'A quiet, editorial look: serif headings, warm neutrals and generous white space',
+        'Four “Why Merusri” cards that turn the brand’s values into plain promises',
+        'A full-width project slider to browse nine communities one at a time',
+        'Trust in layers: customer stories, awards and the founder’s story',
+        'Blogs and an NRI corner for buyers still doing their research',
       ]],
-      ['the result', 'The redesign is in staging, ready to launch. It brings nine projects, customer reviews, awards and the founder’s story into one calm, premium homepage.'],
+      ['The result', 'The redesign is in staging, ready to launch. It brings nine projects, customer reviews, awards and the founder’s story into one calm, premium homepage.'],
     ],
   },
   // an early one, kept short on purpose
@@ -270,15 +270,15 @@ const PROJECTS = {
     year: '',
     url: 'essem18.com',
     live: 'https://essem18.com/',
-    role: 'design intern',
+    role: 'Design intern',
     page: 'assets/work/essem18-page.jpg',
     process: [
-      ['final design', 'assets/work/essem18-page.jpg', 'the live site on essem18.com'],
+      ['Final design', 'assets/work/essem18-page.jpg', 'The live site on essem18.com'],
     ],
-    shots: [['home', 0], ['projects', 46], ['testimonials', 59]],
+    shots: [['Home', 0], ['Projects', 46], ['Testimonials', 59]],
     story: [
-      ['overview', 'Essem18 builds luxury, nature-led homes across Bangalore. I worked on their website during my internship, one of the first live projects I contributed to.'],
-      ['what i learned', 'It was my first taste of real client feedback and shipping to a live site, and of fitting a lot of content onto a single page.'],
+      ['Overview', 'Essem18 builds luxury, nature-led homes across Bangalore. I worked on their website during my internship, one of the first live projects I contributed to.'],
+      ['What I learned', 'It was my first taste of real client feedback and shipping to a live site, and of fitting a lot of content onto a single page.'],
     ],
   },
   // website: the location page template, designed in Figma and live
@@ -287,129 +287,129 @@ const PROJECTS = {
     year: '',
     url: 'paakashala.com',
     live: 'https://paakashala.com/bangalore/veg-restaurant-in-malleshwaram/',
-    role: 'ui/ux design',
-    tools: 'figma',
+    role: 'UI/UX design',
+    tools: 'Figma',
     page: 'assets/work/paakashala-page.jpg',
     recSeconds: 12,
     process: [
-      ['final design', 'assets/work/paakashala-page.jpg', 'Paakashala’s maroon, warm photos and a small flourish under every heading'],
+      ['Final design', 'assets/work/paakashala-page.jpg', 'Paakashala’s maroon, warm photos and a small flourish under every heading'],
     ],
-    note: 'one layout for every outlet: pick a location, see the space, order in a tap, find your way there.',
-    shots: [['location + tabs', 0], ['gallery + order online', 14], ['location overview', 64], ['faqs + contact', 98]],
+    note: 'One layout for every outlet: pick a location, see the space, order in a tap, find your way there.',
+    shots: [['Location + tabs', 0], ['Gallery + order online', 14], ['Location overview', 64], ['FAQs + contact', 98]],
     story: [
-      ['overview', 'Paakashala is a vegetarian restaurant brand in Bengaluru, with outlets across the city, from Indiranagar and Malleshwaram to JP Nagar and MG Road. I designed its location page: one layout that works for every outlet.'],
-      ['the approach', 'Someone landing on a location page usually wants one of three things: to see the place, to order, or to get there. So each of those sits high on the page, in that order, with questions and contact details after.'],
-      ['what i designed', [
-        'a row of tabs to switch between outlets, with the current location in the heading',
-        'a photo gallery: one large photo with thumbnails of the dining room and storefront',
-        '“order food online” cards for Zomato and Swiggy, each with its own order button',
-        'a location overview with the map beside an address card showing opening hours and rating',
+      ['Overview', 'Paakashala is a vegetarian restaurant brand in Bengaluru, with outlets across the city, from Indiranagar and Malleshwaram to JP Nagar and MG Road. I designed its location page: one layout that works for every outlet.'],
+      ['The approach', 'Someone landing on a location page usually wants one of three things: to see the place, to order, or to get there. So each of those sits high on the page, in that order, with questions and contact details after.'],
+      ['What I designed', [
+        'A row of tabs to switch between outlets, with the current location in the heading',
+        'A photo gallery: one large photo with thumbnails of the dining room and storefront',
+        '“Order food online” cards for Zomato and Swiggy, each with its own order button',
+        'A location overview with the map beside an address card showing opening hours and rating',
         'FAQs next to a “still have questions?” card with call and email buttons',
       ]],
-      ['the result', 'The location pages are live on paakashala.com.'],
+      ['The result', 'The location pages are live on paakashala.com.'],
     ],
   },
   // landing page: all about the scroll-driven banner
   'purva': {
     brand: '#1E3A6E',
     year: '',
-    url: 'purva orient grand · in staging',   // staging links taken off: not public, so no button
-    role: 'ui/ux design, motion',
-    tools: 'figma, claude',
+    url: 'Purva Orient Grand · in staging',   // staging links taken off: not public, so no button
+    role: 'UI/UX design, motion',
+    tools: 'Figma, Claude',
     video: 'assets/work/purva-banner-rec.mp4',   // recorded frame by frame from the landing page itself, 60fps
-    recLabel: 'banner animation',
+    recLabel: 'Banner animation',
     page: 'assets/work/purva-gate.jpg',
     process: [
-      ['final design', 'assets/work/purva-page.jpg', 'the banner, then a calm, stacked page below it'],
+      ['Final design', 'assets/work/purva-page.jpg', 'The banner, then a calm, stacked page below it'],
     ],
-    note: 'one unbroken camera move, from the street to the living room, driven by your scroll.',
+    note: 'One unbroken camera move, from the street to the living room, driven by your scroll.',
     shots: [
-      ['at the gate', 0, 'assets/work/purva-gate.jpg'],
-      ['up the tower', 0, 'assets/work/purva-tower.jpg'],
-      ['onto the balcony', 0, 'assets/work/purva-balcony.jpg'],
-      ['inside, with features', 0, 'assets/work/purva-features.jpg'],
+      ['At the gate', 0, 'assets/work/purva-gate.jpg'],
+      ['Up the tower', 0, 'assets/work/purva-tower.jpg'],
+      ['Onto the balcony', 0, 'assets/work/purva-balcony.jpg'],
+      ['Inside, with features', 0, 'assets/work/purva-features.jpg'],
     ],
     story: [
-      ['overview', 'Purva Orient Grand is a luxury tower by Puravankara on Lalbagh Road, Bengaluru: 97 residences of 3, 4 and 4+S BHK on 1.15 acres. This is its campaign landing page, and the banner is where I pushed hardest.'],
-      ['the idea', 'Instead of a static hero image, the banner is one continuous camera move. You start at the entrance gate, glide through it, rise up the tower, step onto a balcony and arrive in the living room. Scrolling drives the camera, so the visitor sets the pace.'],
-      ['how it works', [
-        'a tall pinned section where scroll position maps to a frame of an image sequence, drawn on a canvas',
-        'the story and the copy arrive together: the title at the gate, the overview as the tower rises, project features once you’re inside',
-        'a lightweight video stands in for the sequence on phones',
-        'the rest of the page stays calm: amenities, location, layouts, gallery, FAQs and a clear enquiry form',
+      ['Overview', 'Purva Orient Grand is a luxury tower by Puravankara on Lalbagh Road, Bengaluru: 97 residences of 3, 4 and 4+S BHK on 1.15 acres. This is its campaign landing page, and the banner is where I pushed hardest.'],
+      ['The idea', 'Instead of a static hero image, the banner is one continuous camera move. You start at the entrance gate, glide through it, rise up the tower, step onto a balcony and arrive in the living room. Scrolling drives the camera, so the visitor sets the pace.'],
+      ['How it works', [
+        'A tall pinned section where scroll position maps to a frame of an image sequence, drawn on a canvas',
+        'The story and the copy arrive together: the title at the gate, the overview as the tower rises, project features once you’re inside',
+        'A lightweight video stands in for the sequence on phones',
+        'The rest of the page stays calm: amenities, location, layouts, gallery, FAQs and a clear enquiry form',
       ]],
-      ['why it matters', 'A luxury buyer is choosing a feeling as much as a floor plan. Travelling from the street into the living room in a single take lets them arrive home before reading a word.'],
-      ['the result', 'The landing page is in staging, ready for launch.'],
+      ['Why it matters', 'A luxury buyer is choosing a feeling as much as a floor plan. Travelling from the street into the living room in a single take lets them arrive home before reading a word.'],
+      ['The result', 'The landing page is in staging, ready for launch.'],
     ],
   },
   // landing page: a neat, airy layout with small motion in every section
   'codename': {
     brand: '#8E6B52',
     year: '',
-    url: 'codename park · in staging',   // staging links taken off: not public, so no button
-    role: 'ui/ux design, motion',
-    tools: 'figma, claude',
+    url: 'Codename Park · in staging',   // staging links taken off: not public, so no button
+    role: 'UI/UX design, motion',
+    tools: 'Figma, Claude',
     video: 'assets/work/codename-tour.mp4',
-    recLabel: 'page tour',
+    recLabel: 'Page tour',
     page: 'assets/work/codename-page.jpg',
     process: [
-      ['final design', 'assets/work/codename-page.jpg', 'warm, quiet and airy, with small motion in every section'],
+      ['Final design', 'assets/work/codename-page.jpg', 'Warm, quiet and airy, with small motion in every section'],
     ],
-    note: 'white space does the selling: fewer things on screen, each one given room.',
+    note: 'White space does the selling: fewer things on screen, each one given room.',
     shots: [
-      ['hero', 0],
-      ['overview', 10],
-      ['highlights', 20],
-      ['amenities', 30],
-      ['by day', 0, 'assets/work/codename-day.jpg'],
-      ['by night', 0, 'assets/work/codename-night.jpg'],
+      ['Hero', 0],
+      ['Overview', 10],
+      ['Highlights', 20],
+      ['Amenities', 30],
+      ['By day', 0, 'assets/work/codename-day.jpg'],
+      ['By night', 0, 'assets/work/codename-night.jpg'],
     ],
     story: [
-      ['overview', 'Codename Park, pre-launching as Purva Horizon, is Puravankara’s low-density tower on Hennur Main Road: 192 residences across two wings on about 3 acres, with around 82% open space. This is its pre-launch landing page.'],
-      ['the approach', 'For a luxury buyer, restraint is the luxury. I kept the layout neat and let white space do the work: one idea per section, generous margins, light type and a warm, quiet palette, so every image and every number gets room to breathe.'],
-      ['small motion, everywhere', [
-        'the hero opens out of a small square into a full-screen film, and the headline settles in after it',
-        'headings and copy fade up softly as each section arrives',
-        'a coverflow for amenities, and a lookbook where the centre image steps forward',
-        'a day and night switch on “The Architecture of Light” to see the tower after dark',
-        'small touches throughout: unlock-price buttons, stacked video cards, sustainability tabs',
+      ['Overview', 'Codename Park, pre-launching as Purva Horizon, is Puravankara’s low-density tower on Hennur Main Road: 192 residences across two wings on about 3 acres, with around 82% open space. This is its pre-launch landing page.'],
+      ['The approach', 'For a luxury buyer, restraint is the luxury. I kept the layout neat and let white space do the work: one idea per section, generous margins, light type and a warm, quiet palette, so every image and every number gets room to breathe.'],
+      ['Small motion, everywhere', [
+        'The hero opens out of a small square into a full-screen film, and the headline settles in after it',
+        'Headings and copy fade up softly as each section arrives',
+        'A coverflow for amenities, and a lookbook where the centre image steps forward',
+        'A day and night switch on “The Architecture of Light” to see the tower after dark',
+        'Small touches throughout: unlock-price buttons, stacked video cards, sustainability tabs',
       ]],
-      ['why it works', 'Every animation is small and quick, so the page feels alive at each scroll without ever getting loud. The motion invites a closer look, and the white space keeps it feeling premium.'],
-      ['the result', 'The landing page is in staging, ready for launch.'],
+      ['Why it works', 'Every animation is small and quick, so the page feels alive at each scroll without ever getting loud. The motion invites a closer look, and the white space keeps it feeling premium.'],
+      ['The result', 'The landing page is in staging, ready for launch.'],
     ],
   },
   // landing page: the client wanted height, so the page lives in the clouds
   'diamond': {
     brand: '#3D84C4',
     year: '',
-    url: 'codename diamond · in staging',   // staging links taken off: not public, so no button
-    role: 'ui/ux design, motion',
-    tools: 'figma, claude',
+    url: 'Codename Diamond · in staging',   // staging links taken off: not public, so no button
+    role: 'UI/UX design, motion',
+    tools: 'Figma, Claude',
     video: 'assets/work/diamond-rec.mp4',   // recorded frame by frame from the staging page itself, 60fps
-    recLabel: 'cloud transition',
+    recLabel: 'Cloud transition',
     page: 'assets/work/diamond.jpg',
     process: [
-      ['final design', 'assets/work/diamond-page.jpg', 'towers, hallmarks and every section floating on the same sky'],
+      ['Final design', 'assets/work/diamond-page.jpg', 'Towers, hallmarks and every section floating on the same sky'],
     ],
-    note: 'the client wanted height, so the whole page lives in the clouds.',
+    note: 'The client wanted height, so the whole page lives in the clouds.',
     shots: [
-      ['on the balcony', 0, 'assets/work/diamond.jpg'],
-      ['clouds roll in', 0, 'assets/work/diamond-clouds.jpg'],
-      ['through the clouds', 0, 'assets/work/diamond-descent.jpg'],
-      ['the towers', 0, 'assets/work/diamond-tower.jpg'],
-      ['hallmarks on the sky', 0, 'assets/work/diamond-hallmarks.jpg'],
-      ['gallery', 0, 'assets/work/diamond-gallery.jpg'],
+      ['On the balcony', 0, 'assets/work/diamond.jpg'],
+      ['Clouds roll in', 0, 'assets/work/diamond-clouds.jpg'],
+      ['Through the clouds', 0, 'assets/work/diamond-descent.jpg'],
+      ['The towers', 0, 'assets/work/diamond-tower.jpg'],
+      ['Hallmarks on the sky', 0, 'assets/work/diamond-hallmarks.jpg'],
+      ['Gallery', 0, 'assets/work/diamond-gallery.jpg'],
     ],
     story: [
-      ['overview', 'Codename Diamond is Puravankara’s Purva Hallmark on Kanakapura Road: twin towers where homes start from the 7th floor, about 100 feet above the ground. This is its pre-launch landing page.'],
-      ['the brief', 'The client wanted buyers to feel the height: a high, aerial point of view instead of a street-level picture. So I played with clouds.'],
-      ['how the clouds work', [
-        'the banner opens on a balcony high above the city, and as you scroll, clouds roll up from below',
-        'the balcony sinks away and you drop through the cloud layer, coming out above the twin towers with “The Peak of Exceptional Living”',
-        'the rest of the page sits on an open sky, with soft clouds drifting behind every section',
-        'script and serif type with white text on blue keep it airy and light',
+      ['Overview', 'Codename Diamond is Puravankara’s Purva Hallmark on Kanakapura Road: twin towers where homes start from the 7th floor, about 100 feet above the ground. This is its pre-launch landing page.'],
+      ['The brief', 'The client wanted buyers to feel the height: a high, aerial point of view instead of a street-level picture. So I played with clouds.'],
+      ['How the clouds work', [
+        'The banner opens on a balcony high above the city, and as you scroll, clouds roll up from below',
+        'The balcony sinks away and you drop through the cloud layer, coming out above the twin towers with “The Peak of Exceptional Living”',
+        'The rest of the page sits on an open sky, with soft clouds drifting behind every section',
+        'Script and serif type with white text on blue keep it airy and light',
       ]],
-      ['the result', 'The landing page is in staging, ready for launch.'],
+      ['The result', 'The landing page is in staging, ready for launch.'],
     ],
   },
   // landing page, live
@@ -418,24 +418,24 @@ const PROJECTS = {
     year: '',
     url: 'tvsemerald.com',
     live: 'https://www.tvsemerald.com/lp/tvs-emerald-altura-2-3-bhk-apartments-bangalore/',
-    role: 'ui/ux design',
-    tools: 'figma, claude',
+    role: 'UI/UX design',
+    tools: 'Figma, Claude',
     page: 'assets/work/altura-page.jpg',
     process: [
-      ['final design', 'assets/work/altura-page.jpg', 'the live landing page on tvsemerald.com'],
+      ['Final design', 'assets/work/altura-page.jpg', 'The live landing page on tvsemerald.com'],
     ],
-    note: 'the price, the place and the offer, all above the fold.',
-    shots: [['hero', 0], ['highlights', 25], ['location', 34], ['pricing', 59], ['master plan', 69], ['reviews', 95]],
+    note: 'The price, the place and the offer, all above the fold.',
+    shots: [['Hero', 0], ['Highlights', 25], ['Location', 34], ['Pricing', 59], ['Master plan', 69], ['Reviews', 95]],
     story: [
-      ['overview', 'TVS Emerald Altura is a community of 3 bed homes in Sathanur, North Bengaluru, from TVS Emerald. This is its campaign landing page, and it’s live.'],
-      ['what i did', [
-        'a split hero that puts the project name, price and location side by side, with an offers ticker underneath',
-        'a quick enquiry form right below the fold, and again at the end of the page',
-        'image-led highlight cards, then location, key features and clubhouse amenities',
-        'a single, clear pricing card, then master, floor and unit plans in tabs',
-        'trust at the end: about TVS Emerald and customer reviews',
+      ['Overview', 'TVS Emerald Altura is a community of 3 bed homes in Sathanur, North Bengaluru, from TVS Emerald. This is its campaign landing page, and it’s live.'],
+      ['What I did', [
+        'A split hero that puts the project name, price and location side by side, with an offers ticker underneath',
+        'A quick enquiry form right below the fold, and again at the end of the page',
+        'Image-led highlight cards, then location, key features and clubhouse amenities',
+        'A single, clear pricing card, then master, floor and unit plans in tabs',
+        'Trust at the end: about TVS Emerald and customer reviews',
       ]],
-      ['the result', 'The landing page is live on tvsemerald.com.'],
+      ['The result', 'The landing page is live on tvsemerald.com.'],
     ],
   },
   // landing page: designed in Figma; the live site was built without this design, so there's no live link
@@ -443,56 +443,56 @@ const PROJECTS = {
     brand: '#4B4A47',
     noFlow: true,        // the build didn't follow the design, so the hand-off step doesn't apply
     year: '',
-    url: 'moss coworking · figma design',
-    role: 'ui/ux design',
-    tools: 'figma',
+    url: 'Moss Coworking · Figma design',
+    role: 'UI/UX design',
+    tools: 'Figma',
     page: 'assets/work/moss-page.jpg',
     figma: 'https://www.figma.com/proto/zyV6vI0A6in2dfcLh4QgNJ/Moss-coworking-space?node-id=317-587&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=317%3A587&page-id=0%3A1',
-    recLabel: 'figma design',
+    recLabel: 'Figma design',
     recSeconds: 18,
     process: [
-      ['final design', 'assets/work/moss-page.jpg', 'the full page in Figma: big office photos, soft greys and rounded cards'],
+      ['Final design', 'assets/work/moss-page.jpg', 'The full page in Figma: big office photos, soft greys and rounded cards'],
     ],
-    note: 'a calm, photo-led page where the enquiry form is the first thing you can act on.',
-    shots: [['hero + enquiry', 0], ['what are you looking for', 21], ['about', 34], ['why choose us', 47], ['locations', 61], ['offerings', 89]],
+    note: 'A calm, photo-led page where the enquiry form is the first thing you can act on.',
+    shots: [['Hero + enquiry', 0], ['What are you looking for', 21], ['About', 34], ['Why choose us', 47], ['Locations', 61], ['Offerings', 89]],
     story: [
-      ['overview', 'Moss runs managed office spaces in Bengaluru, from private office suites and ready-to-move-in offices to full floors, meeting rooms and desk memberships, in areas like Indiranagar, Koramangala and MG Road. I designed this landing page for them in Figma.'],
-      ['the approach', 'Someone looking for office space wants to see the space, understand the options and get in touch quickly. So the page leads with a big office photo and a short enquiry form, then answers questions one section at a time, with plenty of room around each.'],
-      ['what i designed', [
-        'a full-width photo hero with one headline and a four-field enquiry form (name, phone, email, number of seats) sitting right on it',
-        '“what are you looking for?”: four numbered cards for coworking, managed offices, private offices and on-demand meeting rooms',
-        'a short story with a photo collage, then eight “why choose us” cards with simple line icons',
-        'location cards, a “trusted by” strip and six offering tiles, from 45–60 day delivery to built-to-suit spaces',
-        'a sticky “enquire now” tab and a WhatsApp button, so help is one tap away anywhere on the page',
+      ['Overview', 'Moss runs managed office spaces in Bengaluru, from private office suites and ready-to-move-in offices to full floors, meeting rooms and desk memberships, in areas like Indiranagar, Koramangala and MG Road. I designed this landing page for them in Figma.'],
+      ['The approach', 'Someone looking for office space wants to see the space, understand the options and get in touch quickly. So the page leads with a big office photo and a short enquiry form, then answers questions one section at a time, with plenty of room around each.'],
+      ['What I designed', [
+        'A full-width photo hero with one headline and a four-field enquiry form (name, phone, email, number of seats) sitting right on it',
+        '“What are you looking for?”: four numbered cards for coworking, managed offices, private offices and on-demand meeting rooms',
+        'A short story with a photo collage, then eight “why choose us” cards with simple line icons',
+        'Location cards, a “trusted by” strip and six offering tiles, from 45–60 day delivery to built-to-suit spaces',
+        'A sticky “enquire now” tab and a WhatsApp button, so help is one tap away anywhere on the page',
       ]],
-      ['about the live site', 'The live site at moss.space was built separately and looks different, so this case study shows the page as I designed it. The full design is in the Figma prototype.'],
+      ['About the live site', 'The live site at moss.space was built separately and looks different, so this case study shows the page as I designed it. The full design is in the Figma prototype.'],
     ],
   },
   // landing page: a prairie-style plotted community, in staging
   'serenova': {
     brand: '#4B5441',
     year: '',
-    url: 'merusri serenova · in staging',   // staging links taken off: not public, so no button
-    role: 'ui/ux design',
-    tools: 'figma, claude',
+    url: 'Merusri Serenova · in staging',   // staging links taken off: not public, so no button
+    role: 'UI/UX design',
+    tools: 'Figma, Claude',
     page: 'assets/work/serenova-page.jpg',
     recSeconds: 30,
     process: [
-      ['final design', 'assets/work/serenova-page.jpg', 'moss green and cream, soft curves between sections, the land shown in renders'],
+      ['Final design', 'assets/work/serenova-page.jpg', 'Moss green and cream, soft curves between sections, the land shown in renders'],
     ],
-    note: 'nature doesn’t build in straight lines, so neither does the page: soft curves, quiet greens, room to breathe.',
-    shots: [['hero', 0], ['overview', 6], ['masterplan', 13], ['plot sizes', 20], ['infrastructure', 28], ['amenities', 34], ['why invest', 41], ['location', 79]],
+    note: 'Nature doesn’t build in straight lines, so neither does the page: soft curves, quiet greens, room to breathe.',
+    shots: [['Hero', 0], ['Overview', 6], ['Masterplan', 13], ['Plot sizes', 20], ['Infrastructure', 28], ['Amenities', 34], ['Why invest', 41], ['Location', 79]],
     story: [
-      ['overview', 'Merusri Serenova is a plotted community by Merusri Developers on Maragondanahalli – Chapparkal Road in North Bengaluru: 166 plots from 1,200 to 4,000 sq ft across 12.5 acres, laid out like a prairie. This is its landing page.'],
-      ['the approach', 'Plot buyers are deciding on land, not a finished home, so they need to picture the place and trust the plan. The page leans into the prairie idea: a calm moss green and cream palette, soft wavy edges between sections and big renders of the open, green layout.'],
-      ['what i designed', [
-        'a full-screen hero with the line, plot sizes, starting price and three clear actions',
-        'a masterplan with numbered hotspots, and a plot table with sizes, availability tags and an enquire button on every row',
-        'an infrastructure accordion: six vertical tabs that open one at a time, from roads to street lighting',
-        'a “why invest” section where the photo stays pinned on the left and changes as six reasons scroll past',
-        'location highlights beside an illustrated map, then the developer’s story, resident voices and credentials',
+      ['Overview', 'Merusri Serenova is a plotted community by Merusri Developers on Maragondanahalli – Chapparkal Road in North Bengaluru: 166 plots from 1,200 to 4,000 sq ft across 12.5 acres, laid out like a prairie. This is its landing page.'],
+      ['The approach', 'Plot buyers are deciding on land, not a finished home, so they need to picture the place and trust the plan. The page leans into the prairie idea: a calm moss green and cream palette, soft wavy edges between sections and big renders of the open, green layout.'],
+      ['What I designed', [
+        'A full-screen hero with the line, plot sizes, starting price and three clear actions',
+        'A masterplan with numbered hotspots, and a plot table with sizes, availability tags and an enquire button on every row',
+        'An infrastructure accordion: six vertical tabs that open one at a time, from roads to street lighting',
+        'A “why invest” section where the photo stays pinned on the left and changes as six reasons scroll past',
+        'Location highlights beside an illustrated map, then the developer’s story, resident voices and credentials',
       ]],
-      ['the result', 'The landing page is in staging, ready for launch.'],
+      ['The result', 'The landing page is in staging, ready for launch.'],
     ],
   },
 
@@ -502,8 +502,8 @@ const PROJECTS = {
     noFlow: true,
     year: '',
     url: '',
-    role: 'graphic design · personal',
-    tools: 'adobe illustrator',
+    role: 'Graphic design · personal',
+    tools: 'Adobe Illustrator',
     poster: 'assets/work/poster-snackables.jpg',      // shown as one still image, no recording
     page: 'assets/work/poster-snackables.jpg',
     note: 'A playful poster about the small snacks that rescue an afternoon: bold type, a textured lilac background and a loose collage of snack packs. Made in Adobe Illustrator when I tried graphic design for fun, alongside my UI/UX work. The packaging shown belongs to its brands.',
@@ -513,8 +513,8 @@ const PROJECTS = {
     noFlow: true,
     year: '',
     url: '',
-    role: 'graphic design · personal',
-    tools: 'adobe illustrator',
+    role: 'Graphic design · personal',
+    tools: 'Adobe Illustrator',
     poster: 'assets/work/poster-sunflower.jpg',      // shown as one still image, no recording
     page: 'assets/work/poster-sunflower.jpg',
     note: 'An editorial poster built around a single sunflower bud, with two short facts about the plant and an arched, shadowed title. Made in Adobe Illustrator as part of the same graphic design side project.',
@@ -524,8 +524,8 @@ const PROJECTS = {
     noFlow: true,
     year: '',
     url: '',
-    role: 'graphic design · personal',
-    tools: 'adobe illustrator',
+    role: 'Graphic design · personal',
+    tools: 'Adobe Illustrator',
     poster: 'assets/work/poster-margarita.jpg',      // shown as one still image, no recording
     page: 'assets/work/poster-margarita.jpg',
     note: 'A minimal recipe poster for a classic Tequila Margarita: one bold orange, an elegant serif and a simple illustrated glass. Made in Adobe Illustrator as part of the same graphic design side project.',
@@ -817,7 +817,7 @@ if (caseEl && tiles.length) {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'proc';
-      b.setAttribute('aria-label', `Play the ${label}`);
+      b.setAttribute('aria-label', `Play: ${label}`);
       b.innerHTML = '<span class="proc-frame"><img class="proc-img" alt="" decoding="async" /></span><span class="proc-label"></span><span class="proc-cap"></span>';
       const pi = b.querySelector('.proc-img');
       pi.src = img;
@@ -848,7 +848,7 @@ if (caseEl && tiles.length) {
     const mob = $('.case-mobile');
     const ph = p.phone;
     // one phone is enough: the whole mobile page, from the top
-    mob.querySelector('.phone-row').replaceChildren(...(ph ? [['the full mobile page', 0]] : []).map(([cap, y], k) => {
+    mob.querySelector('.phone-row').replaceChildren(...(ph ? [['The full mobile page', 0]] : []).map(([cap, y], k) => {
       const f = document.createElement('figure');
       f.className = 'phone';
       f.style.setProperty('--p', k);
@@ -895,7 +895,7 @@ if (caseEl && tiles.length) {
     const live = p.live || (p.url && /\./.test(p.url) && !/\s/.test(p.url) ? `https://${p.url}` : '');
     visit.hidden = !live;
     if (live) visit.href = live;
-    visit.firstChild.textContent = `${p.liveLabel || 'visit live site'} `;
+    visit.firstChild.textContent = `${p.liveLabel || 'Visit live site'} `;
 
     // on a phone, a project can show its mobile page in a phone, rather than the full-size page shrunk
     const phoneRec = !!(p.mobileRec && p.phone && narrow.matches);
@@ -925,7 +925,7 @@ if (caseEl && tiles.length) {
     player.classList.toggle('is-video', hasVideo);
     player.style.setProperty('--rec', `${p.recSeconds || 14}s`);   // until the page image says how long it is
     timeRec(curPage, isApp || phoneRec);
-    $('.player-label').textContent = p.recLabel || 'screen recording';
+    $('.player-label').textContent = p.recLabel || 'Screen recording';
 
     // screenshots stay where they are: pointing at one makes it a little bigger (no jump up to the player)
     strip.replaceChildren(...(p.shots || []).map(([cap, pos, img]) => {
@@ -1058,14 +1058,14 @@ if (copyBtn) {
     copyBtn.classList.remove('is-copied');
     void copyBtn.offsetWidth;
     copyBtn.classList.add('is-copied');
-    label.textContent = ok ? 'copied!' : 'copy';
+    label.textContent = ok ? 'Copied!' : 'Copy';
     if (toast) {
-      toast.textContent = ok ? 'copied — talk soon!' : `couldn’t copy, it’s ${email}`;
+      toast.textContent = ok ? 'Copied — talk soon!' : `Couldn’t copy, it’s ${email}`;
       toast.classList.add('is-on');
     }
     t = setTimeout(() => {
       copyBtn.classList.remove('is-copied');
-      label.textContent = 'copy';
+      label.textContent = 'Copy';
       toast?.classList.remove('is-on');
     }, 2200);
   });
