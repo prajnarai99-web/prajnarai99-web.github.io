@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Original paintings · Online gallery</title>
+  <meta name="description" content="Original paintings, signed and shipped insured worldwide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap">
+  <script>
+    /* open at the top on every refresh: stop the browser restoring the last scroll before anything is drawn */
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    (function () {
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      if (nav && nav.type === 'reload' && location.hash) history.replaceState(null, '', location.pathname + location.search);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/noir.css?v=38">
+  <link rel="stylesheet" href="css/shop.css?v=44">
+</head>
+<body class="is-loading" id="top">
+
+  <!-- ============ LOADER: a quiet count while the paintings load, then it fades away ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader-count" id="loader-count">0%</span>
+  </div>
+  <div class="veil" aria-hidden="true"><span></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <nav class="nav-left" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#workshops">Workshops</a>
+    </nav>
+    <a class="nav-mid" href="#top" aria-label="Home"><span id="yr-a">20</span><span class="mono" id="mono"></span><span id="yr-b">26</span></a>
+    <div class="nav-right">
+      <a class="pill" href="#contact">Contact</a>
+      <a class="dot-btn" href="#contact" aria-label="Contact">↘</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO: the paintings come in first, then her name, then one line ============ -->
+    <section class="hero" id="hero">
+      <div class="tiles" id="tiles"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-title" id="hero-title">
+        <h1 class="ht-big"><span class="rise" id="ht-name"></span></h1>
+        <p class="ht-line rise" id="ht-line" style="--d:.7s"></p>
+      </div>
+      <p class="scroll-cue small" aria-hidden="true">Scroll <span>↓</span></p>
+    </section>
+
+    <!-- ============ ABOUT THE ARTIST ============ -->
+    <section class="intro" id="about">
+      <h2 class="intro-title" data-rv><span class="rise">About</span><span class="intro-rule"></span><span class="rise" style="--d:.12s"><i>the artist</i></span></h2>
+      <div class="intro-copy" data-rv>
+        <p class="rise" id="intro-text"></p>
+        <p class="rise" style="--d:.08s" id="intro-text-2"></p>
+        <div class="cta-row rise" style="--d:.15s">
+          <a class="cta" href="collection.html">See the collection <span class="cta-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="pic pic-a" data-rv data-speed="0.16"><div class="pic-in"><img alt="" data-work="3"></div></figure>
+      <figure class="pic pic-b" data-rv data-speed="-0.1"><div class="pic-in"><img alt="" data-work="6" id="artist-photo"></div><figcaption class="pic-cap small" id="artist-cap" hidden></figcaption></figure>
+      <figure class="pic pic-c" data-rv data-speed="0.07"><div class="pic-in"><img alt="" data-work="8"></div></figure>
+    </section>
+
+    <!-- ============ FEATURED: the painting fills the section in black and white;
+         a window in the middle shows the same painting, lined up, in colour ============ -->
+    <section class="feat" id="featured">
+      <div class="feat-panel" id="feat-panel">
+        <div class="fb" id="fb" aria-hidden="true"></div>
+        <div class="fb-shade" aria-hidden="true"></div>
+
+        <a class="wf-wrap" id="feat-link-frame" href="#">
+          <span class="wf"><span class="wf-win" id="wf-win"></span></span>
+        </a>
+
+        <div class="feat-cap">
+          <h3 class="feat-title swap" style="--s:0" id="feat-title"></h3>
+          <button type="button" class="pill swap" style="--s:1" id="feat-more" aria-expanded="false" aria-controls="fd">View details</button>
+        </div>
+
+        <div class="feat-ui">
+          <a class="pill" href="collection.html">Visit gallery</a>
+          <div class="feat-nav">
+            <span class="small feat-count swap" id="feat-count"></span>
+            <div class="feat-arrows">
+              <button type="button" id="feat-prev" class="fa-prev" aria-label="Previous painting"><svg viewBox="0 0 72 24" aria-hidden="true"><path d="M3 13.2C17 10.6 33 15.4 49 12.4c4.5-.8 9-.6 17-.2"/><path d="M55.5 4.8c3.4 3 7 5.6 11 7.4-4.2 1.6-7.6 4.2-10.6 7.4"/></svg></button>
+              <button type="button" id="feat-next" aria-label="Next painting"><svg viewBox="0 0 72 24" aria-hidden="true"><path d="M3 13.2C17 10.6 33 15.4 49 12.4c4.5-.8 9-.6 17-.2"/><path d="M55.5 4.8c3.4 3 7 5.6 11 7.4-4.2 1.6-7.6 4.2-10.6 7.4"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- a drawn arrow that follows the mouse: points back on the left half, on on the right, up over the painting -->
+        <div class="feat-cursor" id="feat-cursor" aria-hidden="true"><span class="fc"><svg viewBox="0 0 72 24" aria-hidden="true"><path d="M3 13.2C17 10.6 33 15.4 49 12.4c4.5-.8 9-.6 17-.2"/><path d="M55.5 4.8c3.4 3 7 5.6 11 7.4-4.2 1.6-7.6 4.2-10.6 7.4"/></svg></span></div>
+
+        <!-- details, only when asked for -->
+        <aside class="fd" id="fd" aria-hidden="true" aria-label="Painting details">
+          <button type="button" class="fd-close" id="fd-close" aria-label="Close details">✕</button>
+          <p class="small mute fd-r" id="fd-count"></p>
+          <h4 class="fd-title fd-r" id="fd-title"></h4>
+          <p class="fd-story fd-r" id="fd-story"></p>
+          <dl class="fd-specs fd-r" id="fd-specs"></dl>
+          <div class="fd-actions fd-r">
+            <a class="fd-go" id="feat-link" href="#">View artwork <span>↗</span></a>
+            <button type="button" class="fd-cart" id="feat-cart">Add to cart</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTION: a strip that moves sideways as you scroll ============ -->
+    <section class="works" id="collection">
+      <div class="works-stage">
+        <h2 class="works-title" data-rv><span class="rise">Selected</span><span class="works-rule"></span><span class="rise" style="--d:.12s"><i>Works</i></span></h2>
+        <div class="works-row" id="works-row"></div>
+        <div class="works-foot small"><span id="works-count"></span><a class="cta cta--ghost" href="collection.html">See every painting <span class="cta-arrow" aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO BUY ============ -->
+    <!-- ============ WORKSHOPS: filled from WORKSHOPS in js/data.js by js/shop.js ============ -->
+    <section class="ws" id="workshops" aria-label="Workshops"></section>
+
+    <section class="buy hw" id="buy" aria-labelledby="buy-title">
+      <h2 class="hw-title" id="buy-title" data-rv><span class="rise">How it</span><span class="hw-rule"></span><span class="rise" style="--d:.12s"><i>works</i></span></h2>
+      <div class="hw-collage">
+        <div class="hw-box hw-box--a" data-rv>
+          <p class="hw-kicker small rise">Buying an original</p>
+          <p class="hw-note rise" style="--d:.08s">Four simple steps, from choosing to unwrapping.</p>
+        </div>
+        <figure class="hw-img hw-img--b" data-rv><img alt="" data-work="0"></figure>
+        <figure class="hw-img hw-img--c" data-rv><img alt="" data-work="5"></figure>
+        <div class="hw-box hw-box--d" data-rv>
+          <p class="hw-note rise">Every painting is an original, one of one, signed by hand.</p>
+          <a class="link rise" style="--d:.08s" href="#contact"><span>↗</span> Ask a question</a>
+        </div>
+        <figure class="hw-img hw-img--e" data-rv><img alt="" data-work="4"></figure>
+      </div>
+      <div class="hw-steps">
+        <ol class="hw-list">
+          <li class="hw-step" data-rv>
+            <h3 class="hw-step-title rise"><span>01</span>Choose</h3>
+            <p class="hw-step-text rise" style="--d:.08s">Pick a painting and buy it at the listed price, or add a few to your cart and check out together.</p>
+          </li>
+          <li class="hw-step" data-rv>
+            <h3 class="hw-step-title rise"><span>02</span>Offer</h3>
+            <p class="hw-step-text rise" style="--d:.08s">Would you like to talk about the price? Make an offer, and she replies within 48 hours.</p>
+          </li>
+          <li class="hw-step" data-rv>
+            <h3 class="hw-step-title rise"><span>03</span>Pay</h3>
+            <p class="hw-step-text rise" style="--d:.08s">A secure payment link arrives by email, valid for 48 hours. The painting is held for you until then.</p>
+          </li>
+          <li class="hw-step" data-rv>
+            <h3 class="hw-step-title rise"><span>04</span>Receive</h3>
+            <p class="hw-step-text rise" style="--d:.08s">Wrapped by hand and shipped insured, free of charge. You have 14 days to return it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FAQ: filled from FAQS in js/data.js ============ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 class="faq-title" id="faq-title" data-rv><span class="rise">Questions</span><span class="faq-rule"></span><span class="rise" style="--d:.12s"><i>answered</i></span></h2>
+      <div class="faq-side" data-rv>
+        <p class="rise">Anything else you would like to know about a painting, a commission or a workshop?</p>
+        <div class="cta-row rise" style="--d:.08s">
+          <a class="cta" id="faq-ask" href="#contact">Ask her directly <span class="cta-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <ol class="faq-list" id="faq-list"></ol>
+    </section>
+  </main>
+
+  <!-- ============ CONTACT + FOOTER ============ -->
+<!-- filled by js/shop.js, the same on every page -->
+  <footer class="cf" id="contact"></footer>
+
+  <script src="js/data.js?v=45"></script>
+  <script src="js/paint.js?v=19"></script>
+  <script src="js/noir.js?v=39"></script>
+  <script src="js/shop.js?v=44"></script>
+</body>
+</html>

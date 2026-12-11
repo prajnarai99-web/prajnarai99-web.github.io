@@ -1,0 +1,201 @@
+/* ==========================================================
+   Home page: one pinned scene.
+   Navy damask wall with paintings hung in carved gold frames;
+   on scroll they line up in a straight row on cream paper and
+   keep moving sideways.
+   Fonts: Cormorant Garamond (titles), Bodoni Moda (collection
+   title, numerals), Inter (small text).
+   ========================================================== */
+:root {
+  --navy: #11203b;
+  --navy-deep: #0a1528;
+  --gold: #c9a14a;
+  --gold-deep: #8a6a24;
+  --paper: #ece3d1;        /* the collection, how-to-buy, and the start of the footer */
+  --ink: #1d1912;
+  --ink-soft: #6b5a43;
+  --white: #f4ecdc;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --display: 'Marcellus', 'Trajan Pro', Georgia, serif;   /* hero title and footer name */
+  --caps: 'Bodoni Moda', 'Didot', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ease: cubic-bezier(0.22, 0.7, 0.12, 1);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 13px; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
+.label { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; }
+
+/* ---------- the pinned scene ---------- */
+.scene { position: relative; height: 270vh; }           /* the scroll length of the whole move */
+.anchor { position: absolute; top: 125vh; }              /* "Available now" lands on the formed row */
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 560px; overflow: hidden; isolation: isolate; }
+
+/* cream paper (underneath) */
+.paper {
+  position: absolute; inset: 0; z-index: 0;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 35%, rgba(255, 252, 244, 0.7), transparent 70%),
+    var(--paper);
+}
+.wall::after {   /* fine grain on the wall */
+  content: ""; position: absolute; inset: 0; opacity: 0.16; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.wall::after { mix-blend-mode: overlay; opacity: 0.18; }
+
+/* navy wall (on top, fades away on scroll) */
+.wall, .foot::before {
+  position: absolute; inset: 0; z-index: 0;
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 45%, rgba(140, 170, 230, 0.14), transparent 70%),
+    radial-gradient(ellipse 120% 90% at 50% 45%, transparent 45%, rgba(2, 6, 16, 0.7) 100%),
+    url("../assets/damask.svg") center / 84px 126px repeat,
+    var(--navy);
+}
+
+/* ---------- hero text ---------- */
+.hero-ui { position: absolute; inset: 0; z-index: 3; color: var(--white); pointer-events: none; }
+.hero-ui a { pointer-events: auto; }
+.hero-ui.is-gone { visibility: hidden; }
+.nav {
+  position: absolute; top: 0; left: 0; right: 0;
+  display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; justify-items: center;
+  padding: 22px 3vw; font-size: 12px; letter-spacing: 0.01em;
+}
+.nav a { opacity: 0.85; transition: opacity 0.3s; }
+.nav a:hover { opacity: 1; }
+.brand { position: relative; padding: 7px 14px; font-weight: 500; font-size: 13px; }
+.brand::before, .brand::after { content: ""; position: absolute; top: 0; bottom: 0; width: 6px; border: 1px solid currentColor; }
+.brand::before { left: 0; border-right: 0; }
+.brand::after { right: 0; border-left: 0; }
+
+.centre {      /* the title sits in the open space in the middle of the wall */
+  position: absolute; left: 50%; top: 48%; transform: translate(-50%, -50%);
+  display: grid; justify-items: center; text-align: center;
+}
+.wall-title {
+  font-family: var(--display); font-weight: 400; white-space: nowrap;
+  font-size: clamp(40px, 5.2vw, 92px); line-height: 1; letter-spacing: 0.03em;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.5);
+}
+.wall-title em { font-style: normal; color: #e2c787; padding: 0 0.08em; }
+.rule {        /* thin gold line with a small diamond */
+  position: relative; display: block; width: 92px; height: 1px; margin-top: clamp(16px, 2.2vw, 28px);
+  background: linear-gradient(90deg, transparent, rgba(226, 199, 135, 0.8), transparent);
+}
+.rule::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 5px; height: 5px;
+  background: #e2c787; transform: translate(-50%, -50%) rotate(45deg);
+}
+.wall-cap {    /* name and price of the painting under the pointer */
+  margin-top: 14px; min-height: 1.4em;
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; white-space: nowrap;
+  opacity: 0; transition: opacity 0.4s var(--ease);
+}
+.wall-cap.is-on, .row-cap.is-on { opacity: 0.85; }
+
+/* ---------- the paintings (placed by js/hero.js) ---------- */
+.hung { position: absolute; inset: 0; z-index: 2; }
+.hang { position: absolute; left: 0; top: 0; width: 100px; aspect-ratio: 1526 / 1845; display: block; will-change: transform; }
+.hang--land { aspect-ratio: 1845 / 1526; }
+.hang-in {        /* sway + pointer depth */
+  position: absolute; inset: 0; display: block;
+  transform: translate3d(var(--px, 0px), var(--py, 0px), 0) rotate(var(--rot, 0deg));
+  transform-origin: 50% 0;   /* hangs from its top */
+  filter: drop-shadow(0 14px 16px rgba(0, 0, 0, var(--sh, 0.55))) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.4));
+}
+.hang:hover, .hang:focus-visible { scale: 1.05; z-index: 1; }
+.hang-window { position: absolute; left: 17.6%; top: 13.5%; right: 17.1%; bottom: 13.2%; overflow: hidden; background: #1a1208; display: block; }
+.hang--land .hang-window { left: 13.2%; top: 17.6%; right: 13.5%; bottom: 17.1%; }
+.hang-art { width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.8s var(--ease), transform 1.2s var(--ease); }
+.hang-art.is-loaded { opacity: 1; }
+.hang:hover .hang-art { transform: scale(1.06); }
+.hang-gold { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; user-select: none; }
+.hang--land .hang-gold {   /* the same frame turned on its side */
+  inset: auto; left: 50%; top: 50%;
+  width: calc(100% * 1526 / 1845); height: calc(100% * 1845 / 1526);
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+/* ---------- collection text (fades in when the row has formed) ---------- */
+.gal-ui { position: absolute; inset: 0; z-index: 3; color: var(--ink); pointer-events: none; opacity: 0; }
+.gal-ui.is-live a { pointer-events: auto; }
+.gal-bar {
+  position: absolute; top: 24px; left: 3vw; right: 3vw;
+  display: flex; justify-content: space-between;
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft);
+}
+.row-cap {
+  position: absolute; left: 0; right: 0; top: calc(var(--rb, 45vh) + 2.2vh); text-align: center;
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft);
+  opacity: 0; transition: opacity 0.4s var(--ease);
+}
+.gal-head {
+  position: absolute; left: 0; right: 0; top: calc(var(--rb, 45vh) + 7vh);
+  display: grid; justify-items: center; gap: clamp(12px, 2vh, 22px); text-align: center; padding: 0 4vw;
+}
+.gal-title {
+  font-family: var(--caps); font-weight: 400; white-space: nowrap;
+  font-size: clamp(34px, 6.2vw, 108px); line-height: 0.95; letter-spacing: 0.01em;
+}
+.gal-title .l { color: var(--ink-soft); font-weight: 400; letter-spacing: 0.04em; }
+.gal-title .b { color: var(--ink); font-weight: 700; }
+.gal-sub { display: flex; align-items: center; gap: 14px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-soft); }
+.gal-sub .line { width: 44px; height: 1px; background: currentColor; opacity: 0.6; }
+.gal-link { font-size: 12px; font-weight: 500; padding-bottom: 3px; border-bottom: 1px solid currentColor; transition: gap 0.3s; }
+.gal-link span { display: inline-block; transition: transform 0.4s var(--ease); }
+.gal-link:hover span { transform: translateX(4px); }
+
+/* ---------- entrance ---------- */
+.nav { opacity: 0; transform: translateY(-10px); transition: opacity 1s var(--ease) 0.1s, transform 1.2s var(--ease) 0.1s; }
+.wall-title, .rule { opacity: 0; transition: opacity 1.6s var(--ease) 0.5s, transform 1.6s var(--ease) 0.5s; }
+.wall-title { transform: translateY(10px); }
+.rule { transition-delay: 0.9s; }
+.hang-in { opacity: 0; translate: 0 -18px; rotate: -2.5deg; transition: opacity 1.1s var(--ease) var(--delay, 0s), translate 1.4s var(--ease) var(--delay, 0s), rotate 1.8s cubic-bezier(0.3, 1.5, 0.5, 1) var(--delay, 0s); }
+.hang { transition: scale 0.7s var(--ease); }
+.is-in .nav, .is-in .wall-title, .is-in .rule { opacity: 1; transform: none; }
+.is-in .hang-in { opacity: 1; translate: 0 0; rotate: 0deg; }
+
+/* ---------- how to buy (same paper, so the scene flows on) ---------- */
+.buy { position: relative; background: var(--paper); padding: 8vh 6vw 14vh; color: var(--ink-soft); }
+.buy > .label { text-align: center; margin-bottom: 6vh; }
+.steps { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4vw; max-width: 1100px; margin: 0 auto; }
+.steps li { display: grid; gap: 12px; justify-items: center; text-align: center; }
+.num { font-family: var(--caps); font-size: 34px; color: var(--ink); }
+.steps p { font-family: var(--serif); font-size: 22px; line-height: 1.25; color: var(--ink); max-width: 26ch; }
+
+/* ---------- footer: the navy wall again, faded in from the paper ---------- */
+.foot {
+  position: relative; isolation: isolate; color: var(--white); text-align: center;
+  padding: 36vh 6vw 8vh; display: grid; gap: 22px; justify-items: center; overflow: hidden;
+}
+.foot::before { content: ""; z-index: -2; }
+.foot::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 40vh; z-index: -1; background: linear-gradient(rgb(236 227 209), rgb(236 227 209 / 0.98) 12%, rgb(236 227 209 / 0.88) 30%, rgb(236 227 209 / 0.62) 50%, rgb(236 227 209 / 0.32) 70%, rgb(236 227 209 / 0.1) 87%, rgb(236 227 209 / 0));   /* eased, so there is no visible edge */ }
+.foot-name { font-family: var(--display); font-weight: 400; letter-spacing: 0.03em; font-size: clamp(48px, 7vw, 104px); line-height: 1; }
+.foot-line { font-family: var(--serif); font-size: 20px; max-width: 46ch; opacity: 0.9; }
+.foot-links { display: flex; gap: 24px; font-size: 12px; }
+.foot-links a { border-bottom: 1px solid rgba(244, 236, 220, 0.4); padding-bottom: 2px; }
+
+/* ---------- phones ---------- */
+@media (max-width: 700px) {
+  .nav { grid-template-columns: 1fr auto 1fr; padding: 16px 18px; font-size: 11.5px; }
+  .nav a:nth-child(2), .nav a:nth-child(4) { display: none; }
+  .nav a:first-child { justify-self: start; }
+  .nav a:last-child { justify-self: end; }
+  .centre { top: 47%; }
+  .wall-title { font-size: 10.5vw; }
+  .gal-bar { left: 18px; right: 18px; top: 20px; font-size: 10px; letter-spacing: 0.12em; }
+  .gal-title { white-space: normal; font-size: 12vw; }
+  .gal-title span { display: block; }
+  .gal-sub { font-size: 9.5px; letter-spacing: 0.14em; gap: 10px; }
+  .gal-sub .line { width: 22px; }
+  .steps { grid-template-columns: 1fr; gap: 7vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; transition-delay: 0s !important; animation: none !important; }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Original paintings · Online gallery</title>
+  <meta name="description" content="Original paintings, signed and shipped insured worldwide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500&family=Marcellus&display=swap">
+  <link rel="stylesheet" href="css/hero.css">
+</head>
+<body>
+  <!-- ============ HERO + COLLECTION: one pinned scene ============
+       On scroll the paintings leave the navy wall, line up in a straight row,
+       the wall fades into cream paper, and the row keeps moving sideways. -->
+  <section class="scene" id="hero">
+    <span class="anchor" id="collection"></span>
+    <div class="stage" id="stage">
+      <div class="paper" aria-hidden="true"></div>
+      <!-- navy damask wall (assets/damask.svg) with soft gallery light -->
+      <div class="wall" id="wall" aria-hidden="true"></div>
+
+      <!-- hero text: fades out on scroll -->
+      <div class="hero-ui" id="hero-ui">
+        <nav class="nav" aria-label="Main">
+          <a href="collection.html">Collection</a>
+          <a href="#buy">How to buy</a>
+          <a class="brand" href="index.html"><span id="brand-name"></span></a>
+          <a href="#collection">Available now</a>
+          <a href="#about">About</a>
+        </nav>
+        <div class="centre">
+          <h1 class="wall-title" id="wall-title"></h1>
+          <span class="rule" aria-hidden="true"></span>
+          <p class="wall-cap" id="wall-cap" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <!-- paintings, each in the carved gold frame (assets/frame-gold.webp) -->
+      <div class="hung" id="hung"></div>
+
+      <!-- collection text: fades in once the row has formed -->
+      <div class="gal-ui" id="gal-ui">
+        <div class="gal-bar">
+          <span id="gal-left"></span>
+          <span id="col-count"></span>
+        </div>
+        <p class="row-cap" id="row-cap" aria-live="polite"></p>
+        <div class="gal-head">
+          <h2 class="gal-title" id="gal-title"></h2>
+          <p class="gal-sub"><span class="line"></span><span>Original oil paintings · shipped worldwide</span><span class="line"></span></p>
+          <a class="gal-link" href="collection.html">See every painting <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW TO BUY ============ -->
+  <section class="buy" id="buy" aria-labelledby="buy-title">
+    <h2 id="buy-title" class="label">How to buy</h2>
+    <ol class="steps">
+      <li><span class="num">I</span><p>Choose a painting and buy it at the listed price</p></li>
+      <li><span class="num">II</span><p>Or make an offer; you get a reply within 48 hours</p></li>
+      <li><span class="num">III</span><p>Free insured shipping, 14 days to return</p></li>
+    </ol>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot" id="about">
+    <p class="foot-name" id="foot-name"></p>
+    <p class="foot-line" id="about-text"></p>
+    <nav class="foot-links" aria-label="Contact">
+      <a id="email-link" href="#">Email</a>
+      <a id="ig-link" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a id="wa-link" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/paint.js"></script>
+  <script src="js/hero.js"></script>
+</body>
+</html>
